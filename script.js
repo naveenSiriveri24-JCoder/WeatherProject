@@ -1,5 +1,5 @@
 const checkWeather=async(name)=>{
-    const apiId = ''; // need api key here you can get it from https://openweathermap.org/api
+    const apiId = 'e1586995d17cee0ee3c45e0f981817d7'; // need api key here you can get it from https://openweathermap.org/api
     const apiUrl=`https://api.openweathermap.org/data/2.5/weather?q=${name}&appid=${apiId}`;
     const res=await fetch(apiUrl);
     const data = await res.json();
